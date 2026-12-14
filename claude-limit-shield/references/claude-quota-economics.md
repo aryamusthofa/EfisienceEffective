@@ -1,5 +1,9 @@
 # Claude Quota Economics (Why Limits Happen & How to Beat Them)
 
+## 0. The Blind-Limit Rule (Zero-Margin Assumption)
+
+On Claude App and Desktop Free-Only tiers, remaining quota is hidden from both the user and the AI. Never postpone saving files or checkpoints to "later in the chat." Every batch must end in a clean, resumable state on disk.
+
 ## 1. The Context-Multiplier Trap
 
 In a 5-hour rolling window, quota is consumed by **total tokens processed per turn**, not just the length of your latest prompt:

@@ -22,7 +22,7 @@ Deliver maximum signal per token, per tool call, and per turn across any AI agen
 
 ### 2. Pre-Flight Split & Deliverable-First
 
-- **Pre-Flight Split**: Before heavy work (refactor >3 files, research >10 sources, multi-scene builds), estimate turn weight. Split automatically into atomic batches (**Batch A = working core deliverable + checkpoint**) so work finishes cleanly before any limit or timeout.
+- **Pre-Flight Split & Blind-Limit Rule**: Free-tier agents hide remaining quota from both user and AI. Treat every heavy turn as potentially the last before a silent cutoff: split into atomic batches (**Batch A = working core deliverable + checkpoint**) so every turn ends in a resumable state.
 - **Deliverable-First**: Write and materialize requested files (`.md`, `.docx`, `.zip`, code modules) **before** writing chat commentary. Never burn turn budget on narration and cut off mid-output.
 
 ### 3. Surgical Context & First-Turn Reference Map

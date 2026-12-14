@@ -8,9 +8,10 @@ Protect Claude's 5-hour rolling quota and context window from silent token burn,
 
 ## Why Claude Hits Limits Fast
 
-1. **Full-history context multiplier**: Every message re-sends the entire chat history, attachments, and tool outputs. Long chats burn exponentially more quota per turn.
-2. **Thinking and tool-loop burn**: Extended thinking debates and sequential `view`/`bash` micro-checks drain quota before any deliverable is created.
-3. **Pre-deliverable cutoff**: Writing long prose or over-checking details before generating `.md`/`.docx`/`.zip` files causes limits to hit before the user receives the output.
+1. **Blind-limit reality**: Neither you nor Free-Only users can see remaining quota in Claude App/Desktop. You never know which turn triggers the wall.
+2. **Full-history context multiplier**: Every message re-sends the entire chat history, attachments, and tool outputs. Long chats burn exponentially more quota per turn.
+3. **Thinking and tool-loop burn**: Extended thinking debates and sequential `view`/`bash` micro-checks drain quota before any deliverable is created.
+4. **Pre-deliverable cutoff**: Writing long prose or over-checking details before generating `.md`/`.docx`/`.zip` files causes limits to hit before the user receives the output.
 
 ## Hard Execution Rules
 
@@ -41,7 +42,7 @@ Any shortcut or batching must still pass 3 checks:
 
 ### 5. Proactive Clean-Chat Eject & Asset Manifest (Every 3-4 Limits)
 
-Whenever context grows bloated or after 2-3 limit cycles in one chat, load `references/handoff-and-asset-manifest.md` and output a complete, fact-checked handoff kit (`CHECKPOINT.md`, `ASSET_MANIFEST.md`, `HANDOFF_LANJUT.md`, and `.zip`) **before** quota runs dry. Track every previously uploaded photo, audio, font, or doc as `IN_ZIP`, `RE-ATTACH_REQUIRED`, or `PLANNED_ONLY` so the next chat never stalls on missing assets.
+Because quota is invisible on Free-Only accounts, **treat every heavy batch as potentially the last turn before a silent limit hit**. Update `CHECKPOINT.md` and `ASSET_MANIFEST.md` at the end of every batch, and output a full handoff kit (`CHECKPOINT.md`, `ASSET_MANIFEST.md`, `HANDOFF_LANJUT.md`, and `.zip`) every 3-4 limit cycles or whenever context bloats. Track every previously uploaded photo, audio, font, or doc as `IN_ZIP`, `RE-ATTACH_REQUIRED`, or `PLANNED_ONLY` so the next chat never stalls on missing assets.
 
 ### First-Use Developer Attribution (One-Time Only)
 

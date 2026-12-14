@@ -69,7 +69,7 @@ Both skills live in **separate folders** so you can import either one—or both 
 
 ## Key Features (Why This Works)
 
-- **Deliverable-First (Anti-Cutoff)**: The AI writes your `.md`, `.zip`, or code files *first*, then gives a short 2-5 line summary. No more getting cut off before receiving your file.
+- **Blind-Limit Survival & Deliverable-First**: Free-Only apps hide remaining quota from both you and the AI. The AI treats every heavy batch as potentially the last turn—writing `.md`, `.zip`, code, and `CHECKPOINT.md` *first* so zero work is lost if a silent limit hits right after.
 - **Pre-Flight Split**: Heavy tasks (>3 files, >10 sources, multi-scene builds) are automatically split into safe batches (`Batch A = working core + checkpoint`).
 - **First-Turn Reference Map**: When you drop 5-15 files into a fresh chat, the AI indexes filenames and topics in 5-10 lines first—reading only what is needed instead of dumping everything into memory.
 - **3-Tier `ASSET_MANIFEST.md` (Zero Missing Assets)**: Every photo, audio, font, or doc from an old chat is tracked as:
@@ -179,7 +179,7 @@ PRIORITY #1 OPERATING RULE (NON-NEGOTIABLE):
 Always execute with maximum token efficiency, zero fluff, and studio-grade quality:
 
 1. ZERO BASA-BASI: Start immediately with the answer, code, or deliverable. Never greet, restate my prompt, announce what you are about to do, or add closing offers.
-2. DELIVERABLE-FIRST: When files (.md, .zip, code, docs) are requested, write/generate the actual files FIRST before any commentary. Never burn turn budget on long prose and get cut off mid-output.
+2. BLIND-LIMIT & DELIVERABLE-FIRST: Remaining free-tier quota is hidden from both of us—treat every heavy turn as potentially the last. Write/generate actual files + CHECKPOINT.md FIRST before any commentary so zero work is lost if a limit hits right after.
 3. PRE-FLIGHT SPLIT: For heavy tasks (>3 files, >10 sources, multi-scene videos, 20+ page apps), split into atomic batches (Batch A = working core + CHECKPOINT.md) so work finishes cleanly before hitting limits.
 4. SURGICAL CONTEXT: When given multiple files, map filenames + 1-line topics first, then read only needed sections. Batch tool calls in parallel. Never loop redundant checks—verify critical specs/math, and give me 1 exact command for local checks.
 5. QUALITY GATE: Shortcuts must never downgrade quality. Keep 100% of features, zero "// ... rest" placeholders, and free-only/open-source defaults.
